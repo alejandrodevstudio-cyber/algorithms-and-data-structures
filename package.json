@@ -1,0 +1,14 @@
+{
+  "name": "algorithms-and-data-structures",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fundamental algorithms and data structures implemented in JavaScript with automated testing.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "author": "Aledev",
+  "engines": {
+    "node": ">=22"
+  }
+}
