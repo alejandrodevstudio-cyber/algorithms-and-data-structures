@@ -10,10 +10,12 @@
  * Returns a sorted copy without modifying the input.
  */
 
+import { isDenseFiniteArray } from "./validate.js";
+
 export function insertionSort(items) {
     if (
         !Array.isArray(items) ||
-        !items.every(Number.isFinite)
+        !isDenseFiniteArray(items)
     ) {
         throw new TypeError(
             "Input must be an array of finite numbers."

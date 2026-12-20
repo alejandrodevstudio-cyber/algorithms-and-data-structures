@@ -22,8 +22,8 @@ The project focuses on algorithmic efficiency, modular software design, problem-
 | --- | --- |
 | Data structures | 6 |
 | Algorithms | 8 |
-| Automated unit tests | 150 |
-| Test suites | 14 |
+| Automated tests | 162 |
+| Named test suites | 14 |
 | Verified local test failures | 0 |
 | Verified CI environments | Node.js 22, 24 and 26 |
 | First CI workflow | Successful |
@@ -108,7 +108,8 @@ The project uses the built-in Node.js Test Runner and strict assertions.
 | Searching Algorithms | 20 |
 | Sorting Algorithms | 40 |
 | Graph Traversal | 24 |
-| **Total** | **150** |
+| Audit regressions and benchmark utilities | 12 |
+| **Total** | **162** |
 
 Testing covers:
 
@@ -144,6 +145,9 @@ algorithms-and-data-structures/
 │   └── ai-development-workflow.md
 ├── .gitignore
 ├── algorithms-header.svg
+├── benchmarks/
+├── CHANGELOG.md
+├── package-lock.json
 ├── package.json
 └── README.md
 ```
@@ -171,7 +175,7 @@ algorithms-and-data-structures/
 - Sorting algorithms are designed for dense arrays of finite numbers.
 - Graph traversal returns visitation order rather than reconstructed shortest paths.
 - DFS may require O(V + E) auxiliary space because neighbour lists are copied.
-- Complexity estimates are theoretical rather than measured performance benchmarks.
+- Complexity estimates are theoretical; measured benchmarks are environment-specific.
 
 ## 13 / Project Roadmap
 
@@ -184,7 +188,7 @@ algorithms-and-data-structures/
 - [x] Automated unit testing
 - [x] Remote continuous integration verification
 - [x] Technical documentation
-- [ ] Performance benchmarking
+- [x] Performance benchmarking
 - [ ] Advanced algorithm implementations
 
 Completed milestones represent implemented project activities rather than complete mastery of each topic.
@@ -201,3 +205,8 @@ Completed milestones represent implemented project activities rather than comple
 [JavaScript Fundamentals](https://github.com/alejandrodevstudio-cyber/javascript-fundamentals)
 
 </div>
+
+
+## Sorting Performance Lab
+
+Run `npm run benchmark` to compare four sorting algorithms. See [methodology and limitations](notes/performance-benchmarks.md).

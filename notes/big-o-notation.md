@@ -88,4 +88,4 @@ The complexity figures in this repository are theoretical analyses.
 
 Automated functional tests verify behaviour but do not establish actual runtime performance or prove complexity bounds.
 
-Future work may include reproducible benchmarks using different input sizes and distributions.
+See [Sorting Performance Lab](performance-benchmarks.md) for reproducible measurements.

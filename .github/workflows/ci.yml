@@ -29,5 +29,8 @@ jobs:
           node-version: ${{ matrix.node-version }}
           package-manager-cache: false
 
+      - name: Install locked dependencies
+        run: npm ci
+
       - name: Run automated tests
         run: npm test
